@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickQuiz | Online Assessment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container" id="quiz-container">
+        <div id="start-screen">
+            <h1>Online Quiz</h1>
+            <p>Test your knowledge with 5 quick questions!</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+
+        <div id="quiz-content" class="hidden">
+            <div class="quiz-header">
+                <span id="question-number">Question 1 of 5</span>
+            </div>
+            
+            <h2 id="question-text">Question text goes here?</h2>
+            
+            <div id="options-container">
+                </div>
+
+            <button id="next-btn" class="hidden">Next Question</button>
+        </div>
+
+        <div id="result-screen" class="hidden">
+            <h2>Quiz Completed!</h2>
+            <p>Your final score is:</p>
+            <div class="score-display">
+                <span id="score">0</span> / <span id="total">5</span>
+            </div>
+            <button onclick="location.reload()">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

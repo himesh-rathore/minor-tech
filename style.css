@@ -1,0 +1,114 @@
+/* Color Palette: Indigo & Slate Family */
+:root {
+    --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --card-bg: rgba(255, 255, 255, 0.95);
+    --primary-indigo: #5a67d8;
+    --secondary-slate: #4a5568;
+    --accent-success: #48bb78;
+    --text-main: #2d3748;
+    --text-muted: #718096;
+    --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg-gradient);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    color: var(--text-main);
+}
+
+.quiz-container {
+    background: var(--card-bg);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 550px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+/* Typography */
+h1 { color: var(--primary-indigo); margin-bottom: 0.5rem; }
+h2 { font-size: 1.4rem; line-height: 1.4; margin-bottom: 1.5rem; color: var(--secondary-slate); }
+#question-number {
+    display: inline-block;
+    background: #ebf4ff;
+    color: var(--primary-indigo);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* Options Styling */
+#options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.option-btn {
+    padding: 16px 20px;
+    border: 2px solid #edf2f7;
+    border-radius: 12px;
+    background: white;
+    cursor: pointer;
+    font-size: 1rem;
+    text-align: left;
+    transition: var(--transition);
+    color: var(--secondary-slate);
+    font-weight: 500;
+}
+
+.option-btn:hover {
+    border-color: var(--primary-indigo);
+    background-color: #f7fafc;
+    transform: translateY(-2px);
+}
+
+/* Requirement: Highlight selected option with aesthetic glow */
+.option-btn.selected {
+    border-color: var(--primary-indigo);
+    background-color: #ebf4ff;
+    color: var(--primary-indigo);
+    box-shadow: 0 0 15px rgba(90, 103, 216, 0.2);
+}
+
+/* Button Styling */
+#start-btn, #next-btn, .restart-btn {
+    background: var(--primary-indigo);
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: var(--transition);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#start-btn:hover, #next-btn:hover {
+    background: #4c51bf;
+    box-shadow: 0 7px 14px rgba(0,0,0,0.15);
+    transform: translateY(-1px);
+}
+
+/* Result Screen Styles */
+.score-display {
+    font-size: 4rem;
+    font-weight: 800;
+    background: var(--bg-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 10px 0;
+}
+
+.hidden { display: none; }
